@@ -39,3 +39,6 @@
 - 本機：`python -m http.server 8882`（launch.json 名稱 `sonic-logo-studio`）。Playwright MCP 被別的 session 占用時，改用 Python `playwright.sync_api` 寫腳本跑（放 scratchpad）。
 - 2026-11-15 已驗證：9 樂器渲染（每段 70～360ms、無 NaN）、六候選、編輯／還原／換音階、WAV（2ch 44.1k，可被 Python wave 讀）、MIDI 下載、說明書、收藏、分享連結開新頁還原、聲調模式、390px 無溢出、console 無錯誤。測完清 `sls-*`。
 - **真人耳朵的音色好壞未經使用者確認**；使用者回報哪個樂器難聽就調 `voice()` 對應 case。
+
+## AI 備援
+**AI 備援共用檔 `ai-backup.js`**（2026-12-30 加，正本在 `小工具/tool-scaffold/template/`，改正本後跑 `node ai-backup-sync.mjs --write`，不要直接改這份）：攔截送往 6 家 AI 官方網址的請求——停用的舊模型名稱自動換新、額度用完／忙碌／下架時換同一家其他模型（Gemini 都有免費額度的全試，其他家只往更便宜的換）、失敗時丟出中文原因與處理方法；要在其他程式之前載入。

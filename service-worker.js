@@ -1,5 +1,5 @@
 // 僅供「加入主畫面」安裝需求使用：network-first + 同源快取備援，不快取跨網域請求（跑馬燈、訪客徽章）。
-const CACHE_NAME = 'sonic-logo-studio-shell-v5';
+const CACHE_NAME = 'sonic-logo-studio-shell-v6';
 const SHELL_FILES = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const SHELL_FILES = [
   './engine.js',
   './examples.js',
   './ai.js',
+  './ai-backup.js',
   './icons/icon-192.png',
   './icons/icon-512.png',
 ];
